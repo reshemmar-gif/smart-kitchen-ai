@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Kitchen AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>🍽️ Smart Kitchen AI</h1>
+    <p class="subtitle">Tell us what is in your kitchen. We suggest what to cook and rescue food before it expires.</p>
+
+    <section class="search-panel">
+      <label for="ingredients">Ingredients you have (separate with commas)</label>
+      <div class="search-row">
+        <input type="text" id="ingredients" placeholder="egg:2, onion, bread, tomato:1" autocomplete="off">
+        <button id="findBtn" type="button">Find recipes</button>
+      </div>
+      <p class="hint">Optional: add <b>:days</b> after an ingredient for days until it expires, for example <b>spinach:1</b>.</p>
+      <p class="status" id="status" aria-live="polite"></p>
+    </section>
+
+    <section id="results" aria-live="polite"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

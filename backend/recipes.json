@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Bread Omelette",
+    "ingredients": ["egg", "bread", "onion"],
+    "calories": 280,
+    "wasteScore": 85,
+    "sustainabilityScore": 88,
+    "protein": "High"
+  },
+  {
+    "name": "Tomato Omelette",
+    "ingredients": ["egg", "tomato", "onion"],
+    "calories": 250,
+    "wasteScore": 80,
+    "sustainabilityScore": 82,
+    "protein": "High"
+  },
+  {
+    "name": "Egg Fried Rice",
+    "ingredients": ["egg", "rice", "onion"],
+    "calories": 320,
+    "wasteScore": 84,
+    "sustainabilityScore": 85,
+    "protein": "High"
+  },
+  {
+    "name": "Masala Omelette",
+    "ingredients": ["egg", "green chilli", "onion", "coriander"],
+    "calories": 260,
+    "wasteScore": 82,
+    "sustainabilityScore": 86,
+    "protein": "High"
+  },
+  {
+    "name": "Spinach Omelette",
+    "ingredients": ["egg", "spinach", "onion"],
+    "calories": 240,
+    "wasteScore": 86,
+    "sustainabilityScore": 90,
+    "protein": "High"
+  },
+  {
+    "name": "Vegetable Upma",
+    "ingredients": ["semolina", "carrot", "peas", "onion"],
+    "calories": 230,
+    "wasteScore": 90,
+    "sustainabilityScore": 92,
+    "protein": "Medium"
+  },
+  {
+    "name": "Lemon Rice",
+    "ingredients": ["rice", "lemon", "peanuts", "curry leaves"],
+    "calories": 310,
+    "wasteScore": 85,
+    "sustainabilityScore": 89,
+    "protein": "Medium"
+  },
+  {
+    "name": "Curd Rice",
+    "ingredients": ["rice", "curd", "mustard seeds", "coriander"],
+    "calories": 290,
+    "wasteScore": 83,
+    "sustainabilityScore": 87,
+    "protein": "Medium"
+  },
+  {
+    "name": "Dal Khichdi",
+    "ingredients": ["rice", "lentils", "turmeric", "ghee"],
+    "calories": 340,
+    "wasteScore": 88,
+    "sustainabilityScore": 91,
+    "protein": "High"
+  },
+  {
+    "name": "Poha",
+    "ingredients": ["flattened rice", "onion", "potato", "peanuts"],
+    "calories": 270,
+    "wasteScore": 89,
+    "sustainabilityScore": 93,
+    "protein": "Medium"
+  },
+  {
+    "name": "Aloo Paratha",
+    "ingredients": ["wheat flour", "potato", "butter", "spices"],
+    "calories": 380,
+    "wasteScore": 81,
+    "sustainabilityScore": 84,
+    "protein": "Medium"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "ingredients": ["paneer", "onion", "tomato", "capsicum"],
+    "calories": 330,
+    "wasteScore": 79,
+    "sustainabilityScore": 80,
+    "protein": "High"
+  },
+  {
+    "name": "Chana Masala",
+    "ingredients": ["chickpeas", "onion", "tomato", "ginger"],
+    "calories": 300,
+    "wasteScore": 87,
+    "sustainabilityScore": 94,
+    "protein": "High"
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "ingredients": ["yellow lentils", "ginger", "green chilli", "coriander"],
+    "calories": 220,
+    "wasteScore": 91,
+    "sustainabilityScore": 95,
+    "protein": "High"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "ingredients": ["rice", "carrot", "peas", "beans"],
+    "calories": 310,
+    "wasteScore": 86,
+    "sustainabilityScore": 90,
+    "protein": "Medium"
+  },
+  {
+    "name": "Rajma Chawal",
+    "ingredients": ["kidney beans", "rice", "onion", "tomato"],
+    "calories": 360,
+    "wasteScore": 85,
+    "sustainabilityScore": 92,
+    "protein": "High"
+  },
+  {
+    "name": "Curd Sandwich",
+    "ingredients": ["bread", "hung curd", "cucumber", "carrot"],
+    "calories": 260,
+    "wasteScore": 88,
+    "sustainabilityScore": 89,
+    "protein": "Medium"
+  },
+  {
+    "name": "Mushroom Fried Rice",
+    "ingredients": ["rice", "mushroom", "spring onion", "garlic"],
+    "calories": 300,
+    "wasteScore": 84,
+    "sustainabilityScore": 88,
+    "protein": "Medium"
+  }
+]

@@ -1,0 +1,23 @@
+# Used on the EC2 server. IMAGE_PREFIX is set by the pipeline,
+# e.g. ghcr.io/your-username/smart-kitchen-ai
+services:
+  backend:
+    image: ${IMAGE_PREFIX}-backend:latest
+    container_name: sk-backend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    image: ${IMAGE_PREFIX}-frontend:latest
+    container_name: sk-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

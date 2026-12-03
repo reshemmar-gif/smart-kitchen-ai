@@ -1,0 +1,14 @@
+{
+  "name": "smart-kitchen-ai-backend",
+  "version": "1.0.0",
+  "description": "Smart Kitchen AI - recipe recommendation API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
