@@ -34,4 +34,4 @@ Required GitHub secrets: `EC2_HOST`, `EC2_USER`, `EC2_SSH_KEY`.
 ## Submission details
 - Project name: Smart Kitchen AI
 - GitHub repository: https://github.com/reshemmar-gif/smart-kitchen-ai
-- CI/CD status: `<paste Actions run URL>`
+- CI/CD status: Successful (GitHub Actions deployment completed)
