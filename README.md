@@ -33,7 +33,5 @@ Required GitHub secrets: `EC2_HOST`, `EC2_USER`, `EC2_SSH_KEY`.
 
 ## Submission details
 - Project name: Smart Kitchen AI
-- GitHub repository: `<paste URL>`
-- Frontend URL: `http://<EC2_PUBLIC_IP>`
-- Backend API URL: `http://<EC2_PUBLIC_IP>:3000/api/health`
+- GitHub repository: https://github.com/reshemmar-gif/smart-kitchen-ai
 - CI/CD status: `<paste Actions run URL>`
